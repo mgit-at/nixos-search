@@ -1,5 +1,9 @@
 # search.nixos.org
 
+> [!WARNING]
+> **Project Discontinued**  
+> This repository served as an internal proof of concept that has now concluded. No further development is planned, and this project is scheduled for teardown.
+
 This repository contains the scripts and the web application for
 `search.nixos.org`. 
 
